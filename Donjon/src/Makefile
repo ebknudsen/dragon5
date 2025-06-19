@@ -19,7 +19,7 @@ PREPRO = cpp
 ifeq ($(openmp),1)
   COMP = -fopenmp
   PREPRO = cpp -D_OPENMP
-  ccompiler = gcc-11
+  ccompiler = gcc
 else
   COMP =
 endif

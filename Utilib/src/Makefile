@@ -17,7 +17,7 @@ ccompiler = gcc
 opt = -O
 ifeq ($(openmp),1)
   COMP = -fopenmp
-  ccompiler = gcc-11
+  ccompiler = gcc
 else
   COMP =
 endif

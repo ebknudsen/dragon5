@@ -17,7 +17,7 @@ opt = -O
 PREPRO = cpp
 ifeq ($(openmp),1)
   COMP = -fopenmp
-  ccompiler = gcc-11
+  ccompiler = gcc
   PREPRO = cpp -DOPENMP
 else
   COMP =
@@ -119,7 +119,7 @@ ifeq ($(hdf5),1)
   LFLAGS += -L${HDF5_DIR}/lib -lhdf5
 endif
 
-SRCC = $(shell ls *.c)
+SRCC = $(shell ls *.c 2>/dev/null)
 SRC77 = $(shell ls *.f)
 SRCF77 = $(shell ls *.F)
 ifeq ($(python_version_major),2)
