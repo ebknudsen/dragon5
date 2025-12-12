@@ -114,8 +114,8 @@ endif
 
 ifeq ($(hdf5),1)
   CFLAGS += -DHDF5_LIB
-  FLAGS += -DHDF5_LIB -I${HDF5_DIR}/include
-  FFLAGS += -I${HDF5_DIR}/include
+  FLAGS += -DHDF5_LIB -I${HDF5_DIR}
+  FFLAGS += -I${HDF5_DIR}
   LFLAGS += -L${HDF5_DIR}/lib -lhdf5
 endif
 
